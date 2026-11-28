@@ -1,25 +1,23 @@
-version: 2
+version: 3
 name: Main
 camera: camera
-nodes:
-  - type: Node
-    id: main-root
+objects:
+  - id: main-root
     name: Main
     children:
-      - type: Camera
-        id: camera
+      - id: camera
         name: Camera
-        x: 480
-        y: 270
-        zoom: 1
-      - type: Sprite
-        id: square
+        transform: {type: Transform2D, x: 480, y: 270}
+        components:
+          - type: Camera
+            zoom: 1
+      - id: square
         name: Square
-        scaleX: 10
-        scaleY: 10
-        texture: {root: game, path: white.png}
-        x: 400
-        y: 190
-      - type: Quit
-        id: quit
+        transform: {type: Transform2D, x: 400, y: 190, scaleX: 10, scaleY: 10}
+        components:
+          - type: SpriteRenderer
+            texture: {root: game, path: white.png}
+      - id: quit
         name: Quit
+        components:
+          - type: Quit

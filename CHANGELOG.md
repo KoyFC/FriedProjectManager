@@ -9,6 +9,9 @@ All notable changes to Fried Project Manager are written here, newest version fi
 
 ## vX.Y.Z
 
+### Changed
+- The new project's scene is version 3 and its `Quit` is a component in `src/components/`, for the engine's game objects.
+
 ### Added
 - A project whose project file, scenes or import settings are written in JSON is offered a conversion to YAML when it opens, with a backup of the originals in `.fried/json-backup/`.
 
