@@ -9,6 +9,8 @@ All notable changes to Fried Project Manager are written here, newest version fi
 
 ## vX.Y.Z
 
+## v0.6.0 - 2026-11-28
+
 ### Changed
 - The new project's scene is version 3 and its `Quit` is a component in `src/components/`, for the engine's game objects.
 
